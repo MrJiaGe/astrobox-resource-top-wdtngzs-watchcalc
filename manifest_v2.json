@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "top.wdtngzs.watchcalc",
+    "restype": "quick_app",
+    "name": "WatchCalc",
+    "description": "WatchCalc 是一款为手表设计的计算器，支持使用自然的数学表达式进行输入和计算。\n\n### 主要功能\n\n- **基础与科学计算**：支持四则运算、分数、根式、幂、对数、三角函数和常用数学函数。\n- **公式编辑**：通过输入框和光标编辑分数、根式等结构；长按公式可放大查看，拖动浏览较长的表达式。\n- **精确与近似结果**：支持显示分数、根式等精确结果，并可切换查看小数近似值。\n- **方程与矩阵**：支持求解部分方程，以及矩阵的转置、行列式、逆矩阵和线性方程组等运算。\n- **微积分与函数绘图**：支持部分求导、积分、极限、级数运算，以及实函数绘图。\n- **变量与历史记录**：支持保存变量、查看历史记录和恢复先前输入。\n\n### 使用提示\n\n长按顶部分类标签可打开功能目录；部分按键支持长按上滑选择预设。长按公式可进入放大视图，方便阅读较长的表达式。\n\n数学运算受硬件性能、已实现的规则和数值范围限制，并非所有表达式都能得到闭式结果；数值求根和绘图结果也可能遗漏部分情况。",
+    "preview": [
+      "media/area.png",
+      "media/roots.png",
+      "media/matrix-2.0.png",
+      "media/watchcalc-2.4.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/exec-8d4f6150-ca1c-4460-b49b-6efd1cb22dd3.webp",
+    "author": [
+      {
+        "name": "JiaGe",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "2.4.2",
+      "file_name": "downloads/top.wdtngzs.watchcalc.release.2.4.2.rpk",
+      "versionCode": 242
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
