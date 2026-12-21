@@ -23,10 +23,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "2.5.1",
-      "file_name": "downloads/top.wdtngzs.watchcalc.release.2.5.1.rpk",
-      "versionCode": 251,
+      "version": "2.5.2",
+      "file_name": "downloads/top.wdtngzs.watchcalc.release.2.5.2.rpk",
+      "versionCode": 252,
       "updatelogs": [
+        {
+          "version": "2.5.2",
+          "content": "WatchCalc v2.5.2\n\n本次更新主要改善短时间内多次打开和退出计算器时的稳定性。\n本版本含重要性能改进，为确保使用体验，建议您尽快更新至此版本。\n\n功能改进\n\n1. 调整启动进度提示，进入主页前显示当前准备阶段。\n2. 优化退出时的资源清理，减少重复启动时的资源占用。\n3. 优化设置保存和读取顺序，快速重新打开计算器时更可靠地恢复上次设置。"
+        },
         {
           "version": "2.5.1",
           "content": "WatchCalc v2.5.1\n\n本次更新新增简洁的启动页，改善打开计算器时的显示体验。\n\n新增功能\n\n1. 启动时显示 WatchCalc 图标、应用名称、版本号及加载进度。\n\n功能改进\n\n1. 进入主页前先读取计算按钮的显示偏好。无论统一使用中文还是逐个设置，键盘首次显示时就会采用选好的样式。"
