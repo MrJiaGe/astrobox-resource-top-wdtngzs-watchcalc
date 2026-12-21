@@ -23,10 +23,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "2.5.0",
-      "file_name": "downloads/top.wdtngzs.watchcalc.release.2.5.0.rpk",
-      "versionCode": 250,
+      "version": "2.5.1",
+      "file_name": "downloads/top.wdtngzs.watchcalc.release.2.5.1.rpk",
+      "versionCode": 251,
       "updatelogs": [
+        {
+          "version": "2.5.1",
+          "content": "WatchCalc v2.5.1\n\n本次更新新增简洁的启动页，改善打开计算器时的显示体验。\n\n新增功能\n\n1. 启动时显示 WatchCalc 图标、应用名称、版本号及加载进度。\n\n功能改进\n\n1. 进入主页前先读取计算按钮的显示偏好。无论统一使用中文还是逐个设置，键盘首次显示时就会采用选好的样式。"
+        },
         {
           "version": "2.5.0",
           "content": "WatchCalc v2.5.0\n\n本次更新支持自定义计算按钮的显示方式，并扩充了示例题库。\n\n新增功能\n\n1. 计算按钮默认使用数学符号，可在“设置 → 专业度 → 计算按钮”中统一切换为中文。\n2. 支持单独设置每个计算按钮，常用的保留数学符号，不熟悉的改用中文名称。\n\n功能改进\n\n1. 示例题库扩充至 10 道，点击“示例”即可随机载入一道题目。\n2. 连续点击“示例”时，会自动避开上一道题目。"
