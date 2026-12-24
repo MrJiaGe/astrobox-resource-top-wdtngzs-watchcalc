@@ -20,7 +20,28 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "用户反馈群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=gGGFmuFkj0FVHm%2BXuooDs6yHp8AuQqd23QlJzjl7Q2xAziSbuTdPr1viZ8nUqpLc&busi_data=eyJncm91cENvZGUiOiI0OTA1NTYyNzciLCJ0b2tlbiI6ImdDczQ0UWVUVnhWTTdIN0cxY3M4QlRwQ2hBOGcxb0RYekVIbWtKS093QnRRRUtnbkFRRVhmZk1mbVUxZFB0YUgiLCJ1aW4iOiIzMDYwNjY5MzgwIn0%3D&data=hnXTZmsA-KbUFXMaGKJUcFKFDn3r02oRSd3VtD1Ti7oOtXZysyr1tJI1o3t5IktlEEOdGynBTUnpDX404yk6Sw&svctype=4&tempid=h5_group_info",
+      "icon": "wechat-logo"
+    },
+    {
+      "title": "公测群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=ZYqbceslolw5JNCYfwZtBu92XXT5TmuBKOXxHrNy7wJ2802NhUs%2BO%2Fa5jhI25SN9&busi_data=eyJncm91cENvZGUiOiI3NjA1NjMyOTgiLCJ0b2tlbiI6IkJNOFhLZW85RFRFb2JmMzBwWmhGWi91SkUyQW83dk5rdnJ6bSthYnBkaERsa2k3cHdkVGl5VTB0a2ZCbjFmaTYiLCJ1aW4iOiI3MTkwMTM5MDMifQ%3D%3D&data=VGM8NNoldl_WyXGgNU16DRonAdO62E9z5YeuOwM8pEfc38gpocj8aViKol2HilrlQwQJSFgX5Y9JmvtSYpNghw&svctype=4&tempid=h5_group_info",
+      "icon": "code"
+    },
+    {
+      "title": "爱发电购买",
+      "url": "https://ifdian.net/order/create?product_type=1&plan_id=d0a3391cfbf111f1aebf52540083324c&sku=%5B%7B%22sku_id%22%3A%22d0a5be8afbf111f1b43e52540083324c%22,%22count%22%3A1%7D%5D&viokrz_ex=0",
+      "icon": "currency-circle-dollar"
+    },
+    {
+      "title": "兑换码购买",
+      "url": "https://nest.wdtngzs.top/products/watchcalc",
+      "icon": "gift"
+    }
+  ],
   "downloads": {
     "xmrw6": {
       "version": "2.5.3",
